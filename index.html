@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Companion Booking MVP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Companion Booking</h1>
+  </header>
+
+  <div class="filters">
+    <input type="text" id="searchInput" placeholder="Search by name, city or interests...">
+  </div>
+
+  <!-- 🔥 wrap kar diya profiles ko -->
+  <div class="profiles-wrapper" id="profilesWrapper">
+    <div class="profiles" id="profiles"></div>
+  </div>
+
+  <div class="drawer" id="profileDrawer">
+    <span class="close-btn" onclick="closeDrawer()">&times;</span>
+    <div class="drawer-content">
+      <img id="drawerImg" class="drawer-pic" src="" alt="">
+      <h2 id="drawerName"></h2>
+      <p id="drawerGender"></p>
+      <p id="drawerCity"></p>
+      <p id="drawerPrice"></p>
+      <p id="drawerInterests"></p>
+      <button id="bookBtn">Book Now</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>

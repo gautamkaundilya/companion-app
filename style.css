@@ -1,0 +1,130 @@
+/* Previous CSS same as before */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f8f8f8;
+}
+
+header {
+  background: #4f46e5;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+.filters {
+  background: #fff;
+  padding: 1rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.profiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.profile-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+  text-align: center;
+  cursor: pointer;
+}
+
+.profile-card:hover {
+  transform: translateY(-5px);
+}
+
+.profile-card h3 {
+  margin: 0.5rem 0;
+  font-size: 1.2rem;
+}
+
+.profile-card p {
+  margin: 0.2rem 0;
+  color: #555;
+}
+
+.profile-pic {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 0.5rem;
+  border: 2px solid #ddd;
+}
+
+/* Drawer */
+.drawer {
+  position: fixed;
+  top: 0;
+  right: -400px;
+  width: 350px;
+  height: 100%;
+  background: #fff;
+  box-shadow: -2px 0 8px rgba(0,0,0,0.2);
+  transition: right 0.3s ease;
+  z-index: 1000;
+  overflow-y: auto;
+  padding: 1rem;
+}
+
+.drawer.open {
+  right: 0;
+}
+
+.drawer-content {
+  text-align: center;
+}
+
+.drawer-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+button {
+  margin-top: 0.5rem;
+  padding: 0.7rem 1.2rem;
+  border: none;
+  background: #4f46e5;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #4338ca;
+}
+
+.profiles-wrapper {
+  display: flex;
+  transition: margin-right 0.3s ease;
+}
+
+.profiles-wrapper.shifted {
+  margin-right: 350px; /* drawer ke width jitna shift */
+}
+
+.profiles {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
